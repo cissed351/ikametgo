@@ -4,7 +4,9 @@
 @font-face{font-family:Onest;src:url(../fonts/onest-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB}
 @font-face{font-family:Onest;src:url(../fonts/onest-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Readex;src:url(../fonts/readex-pro-arabic-wght-normal.woff2) format("woff2");font-weight:160 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
-:root{color-scheme:light;--ana:#a50021;--ana-koyu:#7a0018;--acik:#fdf0f1;--acik2:#fadfe2;--yazi:#0d0d0d;--soft:#4d4446;--odak:#0d0d0d;--hale:#fff}
+:root{color-scheme:light;--ana:#a50021;--ana-koyu:#7a0018;--acik:#fdf0f1;--acik2:#fadfe2;--yazi:#0d0d0d;--soft:#4d4446;--odak:#0d0d0d;--hale:#fff;--kenar:max(16px,3vw)}
+/* geniş ekranda kenar boşluğu sol alttaki mikrofona yer bırakır, düğmeler altında kalmaz */
+@media(min-width:761px){:root{--kenar:max(3vw,104px - max(0px,(100vw - 1280px)/2))}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-block:24px 96px}
 body{margin:0;background:#fff;color:var(--yazi);font:17px/1.55 Onest,Readex,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
@@ -20,7 +22,7 @@ svg{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-l
 :focus-visible{outline:3px solid var(--odak);outline-offset:3px;box-shadow:0 0 0 3px var(--hale);border-radius:6px}
 main:focus,section:focus{outline:0;box-shadow:none}
 [hidden]{display:none!important}
-.wrap{max-width:1280px;margin-inline:auto;padding-inline:max(16px,3vw)}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:var(--kenar)}
 .sub{font-size:19px;color:var(--soft);max-width:62ch;margin-top:12px}
 .skip{position:absolute;inset-inline-start:12px;top:-90px;background:#fff;padding:12px 18px;font-weight:700;z-index:30}
 .skip:focus{top:8px}
@@ -34,7 +36,7 @@ main:focus,section:focus{outline:0;box-shadow:none}
 .notice{background:var(--acik2);font-size:15px;padding:8px max(16px,3vw);text-align:center}
 .notice a{display:inline-block;padding-block:2px}
 header{background:#fff;border-bottom:1px solid #d9d2d3}
-.bar{max-width:1280px;margin-inline:auto;padding:12px max(16px,3vw);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.bar{max-width:1280px;margin-inline:auto;padding:12px var(--kenar);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
 .logo img{width:178px}
 #ust{display:grid;gap:4px;justify-items:end}
 .langs ul,.main ul{display:flex;flex-wrap:wrap;gap:2px}
@@ -52,7 +54,7 @@ header{background:#fff;border-bottom:1px solid #d9d2d3}
 .say p{font-size:clamp(18px,1.6vw,21px);margin:20px 0 30px;max-width:46ch}
 .hero .btn{font-size:18px}
 .globe{position:relative;min-height:560px}
-.globe>img,.globe canvas{position:absolute;top:-8%;inset-inline-start:0;height:125%;width:calc(100% + max(3vw,(100vw - 1280px)/2 + 38px) + 9vw);max-width:none}
+.globe>img,.globe canvas{position:absolute;top:-8%;inset-inline-start:0;height:125%;width:calc(100% + max(0px,(100vw - 1280px)/2) + var(--kenar) + 9vw);max-width:none}
 .globe>img{object-fit:cover;object-position:50% 50%}
 .globe canvas{opacity:0;transition:opacity .5s}
 .globe.on canvas{opacity:1}.globe.on>img{opacity:0}
@@ -156,6 +158,8 @@ footer a{display:inline-block;padding-block:9px}
   .balon{inset-inline:12px auto;bottom:84px;max-width:calc(100vw - 24px)}
   .chat,.chat.sol{inset-inline:8px;bottom:8px;width:auto;height:min(640px,calc(100vh - 16px))}
 }
+/* kısa telefon ekranında düğme öne alınır, alttaki yuvarlak düğmelerin altında kalmaz */
+@media(max-width:600px) and (max-height:760px){.say{display:flex;flex-direction:column;align-items:flex-start;padding-top:24px}.say .btn{order:1;margin-top:18px}.say p{order:2;margin-block:18px 0}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.ses.acik{animation:dinle 1.4s ease-in-out infinite}@keyframes dinle{50%{box-shadow:0 0 0 13px #a5002126}}.tasks a,.cards a,.btn{transition:background .18s,color .18s}}
 @media(forced-colors:active){.btn,.tasks a,.cards a,.ask,.ses,.langs button[aria-pressed=true]{border:2px solid}}
 @media(prefers-reduced-motion:reduce){.pin,.globe canvas{transition:none}}
