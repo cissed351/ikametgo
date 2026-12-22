@@ -1,0 +1,10 @@
+ikametGO - site dosyaları
+index.html : sitenin tamamı bu dosyadan açılır; sayfalar adresin sonundaki # ile değişir (#basvuru, #takip, #belgeler, #yardim, #beyan, #ogrenci ...)
+js/diller.js : ana sayfa, menü ve asistan yazıları (5 dil)
+js/metin/ : diğer sayfaların ve formun yazıları (her dil ayrı dosya)
+js/sayfalar.js : diğer sayfalar ve başvuru formu
+js/komutlar.js : sesli asistanın anladığı istekler
+css/site.css : renkler ve görünüm (renkler en üstte)
+img/ : fotoğraflar. Aynı isimle yeni resim koyarsanız site otomatik onu kullanır.
+Formdaki bilgiler hiçbir yere gönderilmez.
+Fotoğraflar: Unsplash lisansı. Uydu görüntüsü: NASA Blue Marble. Harita: Natural Earth. 3D: three.js (MIT). Yazı tipleri: Onest, Readex Pro (SIL OFL).
