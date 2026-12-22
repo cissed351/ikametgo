@@ -25,7 +25,7 @@ function dilSec(k) {
   $$('[data-label]').forEach(e => e.setAttribute('aria-label', T[e.dataset.label]));
   $$('[data-dil]').forEach(b => b.setAttribute('aria-pressed', b.dataset.dil === dil));
   sus(); dinleBitir(); mikYazi(false); durum(''); balon(); asistanSifirla();
-  SAYFALAR.ayarla(dil, bildir); ciz();
+  SAYFALAR.ayarla(dil, bildir); VIDEO.ayarla(dil, T.vidE); ciz();
 }
 $('#diller').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { dilSec(b.dataset.dil); } });
 
@@ -54,7 +54,7 @@ function basaDon() {
 function adres() { const ad = location.hash.slice(1); return SAYFALAR.var(ad) ? ad : !ad || ad === 'ana' ? '' : null; }
 function yonlen() {
   const ad = adres(); if (ad === null) return;
-  sus(); dinleBitir(); bildir(''); menu(false); if (!pencere.hidden) asistan(false);
+  sus(); dinleBitir(); VIDEO.dur(); bildir(''); menu(false); if (!pencere.hidden) asistan(false);
   sayfa = ad; ciz(); basaDon();
 }
 function ac(ad) { if (ad === sayfa) { ciz(); basaDon(); } else location.hash = ad || 'ana'; }
@@ -98,7 +98,7 @@ function durum(m) { $('#as-durum').textContent = m; }
 function sus() { if (okunan) { const o = okunan; okunan = null; o.bitti(); } SES?.cancel(); }
 // metni sesli okur; cihazda bu dil için ses yoksa false döner
 function soyle(metin, bitti, olmadi) {
-  sus(); dinleBitir();
+  sus(); dinleBitir(); VIDEO.dur();
   const sesler = SES?.getVoices() || [], ses = sesler.find(v => v.lang.toLowerCase().startsWith(dil));
   if (!SES || (sesler.length && !ses)) { olmadi(); return false; }
   const o = okunan = { bitti };
@@ -120,7 +120,7 @@ function oku(b) {
 }
 /* Mikrofonu açar. goster(true/false): düğmenin görünümü, ara: konuşurken gelen yazı, son(metin, hata) */
 function dinle(goster, ara, son) {
-  sus(); dinleBitir(); let metin = '', hata = '';
+  sus(); dinleBitir(); VIDEO.dur(); let metin = '', hata = '';
   const k = kulak = new TANIMA(); k.goster = goster; k.lang = KOD[dil]; k.interimResults = true;
   k.onresult = e => { if (kulak === k) ara(metin = [...e.results].map(r => r[0].transcript).join('')); };
   k.onstart = () => izin.sil();
@@ -178,6 +178,7 @@ sesD.addEventListener('click', () => {
     m => $('#bal-metin').textContent = m,
     (metin, yok) => metin ? anla(metin) : balon(yok ? T.vNo : T.vNone, '', false));
 });
+VIDEO.oynayinca(() => { sus(); dinleBitir(); }); // video başlayınca asistan susar
 const balKapat = () => { sus(); dinleBitir(); balon(); sesD.focus(); };
 $('#bal-kapat').addEventListener('click', balKapat);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && bal.classList.contains('ac')) balKapat(); });
