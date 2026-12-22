@@ -85,6 +85,16 @@ header{background:#fff;border-bottom:1px solid #d9d2d3}
 .sheet li::before{content:counter(n);display:grid;place-items:center;width:48px;height:48px;margin-bottom:14px;border-radius:50%;background:var(--ana);color:#fff;font-size:22px;font-weight:750}
 .sheet li p{margin-top:5px;color:var(--soft)}
 
+.vid .wrap{padding-block:clamp(56px,7vw,104px)}.vid{scroll-margin-top:0}
+.ekran{position:relative;margin-top:30px;max-width:1080px}
+.ekran video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--yazi);border-radius:15px}
+.ekran .btn{position:absolute;top:43%;left:50%;transform:translate(-50%,-50%);min-height:64px;padding:14px 32px;border-color:#fff;font-size:19px;white-space:nowrap;box-shadow:0 6px 18px -6px #0d0d0d80}
+.ekran .btn svg{width:24px;fill:currentColor}
+.vid details{margin-top:18px;max-width:1080px}.vid summary{display:list-item;width:fit-content;padding:10px 4px;font-weight:700;color:var(--ana);cursor:pointer}
+.ekran video:focus{outline:3px solid var(--odak);outline-offset:3px}.vid details p{padding:0}
+.vid ol{margin-top:10px;columns:2;column-gap:48px}.vid li{break-inside:avoid;padding-block:12px;border-top:1px solid #d9d2d3}.vid details .gor{margin-top:3px;font-size:16px;color:var(--soft)}
+@media(max-width:760px){.vid ol{columns:1}.ekran .btn{min-height:52px;padding:9px 22px;font-size:17px;top:40%}}
+
 .help{background:var(--acik)}
 .help .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center;padding-block:clamp(56px,7vw,104px)}
 .help img{border-radius:15px;width:100%;height:100%;max-height:680px;object-fit:cover}
@@ -154,7 +164,7 @@ footer a{display:inline-block;padding-block:9px}
   .cards,.sheet ol{grid-template-columns:minmax(0,1fr)}.cards a{flex-direction:row;text-align:start;gap:18px;padding:20px 18px}.cards svg{width:84px;height:70px}
   .sheet li{display:grid;grid-template-columns:auto 1fr;column-gap:16px}.sheet li::before{grid-row:span 2;margin:0}
   footer ul{grid-template-columns:minmax(0,1fr)}
-  .ask{inset-inline-end:12px;bottom:12px}.ses{inset-inline-start:12px;bottom:12px;width:60px;height:60px}
+  .ask{inset-inline-end:12px;bottom:12px;max-width:calc(100vw - 96px);line-height:1.25;text-align:start}.ses{inset-inline-start:12px;bottom:12px;width:60px;height:60px}
   .balon{inset-inline:12px auto;bottom:84px;max-width:calc(100vw - 24px)}
   .chat,.chat.sol{inset-inline:8px;bottom:8px;width:auto;height:min(640px,calc(100vh - 16px))}
 }

@@ -78,7 +78,15 @@
     </div></div>
   </section>
 
-  <!-- Site tanıtım videosu en son bu bölüme eklenecek -->
+  <section class="vid" id="video-bolumu" aria-labelledby="h-vid" tabindex="-1"><div class="wrap">
+    <h2 id="h-vid" data-t="vidH">Siteyi nasıl kullanırsınız?</h2>
+    <p class="sub" data-t="vidP">1 dakika 25 saniyelik videoda menüden başvuru takibine kadar her adımı izleyin.</p>
+    <div class="ekran">
+      <video id="video" src="video/kullanim-tr.mp4" poster="img/video-kapak-tr.jpg" width="1920" height="1080" controls playsinline preload="metadata" data-label="vidH" aria-label="Siteyi nasıl kullanırsınız?"></video>
+      <button type="button" class="btn" id="video-oyna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><span data-t="vidB">Videoyu oynat</span></button>
+    </div>
+    <details><summary data-t="vidY">Yazılı anlatımı oku</summary><ol id="video-metin"></ol></details>
+  </div></section>
 
   <section class="help" id="destek-bolumu" aria-labelledby="h-help" tabindex="-1"><div class="wrap">
     <img src="img/destek.jpg" width="1200" height="900" loading="lazy" alt="">
@@ -125,6 +133,7 @@
 <script src="js/metin/fr.js"></script>
 <script src="js/sayfalar.js"></script>
 <script src="js/komutlar.js"></script>
+<script src="js/video.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>
