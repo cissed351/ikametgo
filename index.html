@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ikametGO ana sayfa</title>
+<meta name="description" content="Öğrenci projesi: erişilebilir ikamet izni başvuru sitesi.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#icerik" data-t="skip">İçeriğe geç</a>
+
+<header>
+  <p class="notice"><span data-t="notice">Bu site bir ders projesidir, resmî bir kurum sitesi değildir.</span> <a href="https://e-ikamet.goc.gov.tr/" data-t="noticeLink">Resmî site: e-ikamet.goc.gov.tr</a></p>
+  <div class="bar">
+    <a class="logo" href="#ana"><img src="img/logo.svg" width="245" height="60" alt="ikametGO"></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="anamenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span data-t="menu">Menü</span></button>
+    <div id="ust">
+      <nav class="langs" data-label="langs" aria-label="Dil seçimi"><ul id="diller"></ul></nav>
+      <nav class="main" id="anamenu" data-label="nav" aria-label="Ana menü"><ul>
+        <li><a href="#basvuru" data-t="n1">Başvuru</a></li>
+        <li><a href="#takip" data-t="n2">Başvuru takibi</a></li>
+        <li><a href="#belgeler" data-t="n3">Gerekli belgeler</a></li>
+        <li><a href="#yardim" data-t="n4">Yardım</a></li>
+      </ul></nav>
+    </div>
+  </div>
+</header>
+
+<main id="icerik" tabindex="-1">
+<div id="gorunum-ana">
+  <section class="hero">
+    <div class="wrap">
+      <div class="say">
+        <h1 data-t="h1">Türkiye'de ikamet başvurunuz burada başlıyor</h1>
+        <p data-t="lead">Durumunuzu seçin, gerekli belgeleri görün ve başvurunuzu kendi dilinizde, adım adım tamamlayın.</p>
+        <a class="btn" href="#basvuru"><span data-t="cta">Başvuruya başla</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="globe" id="dunya">
+        <img src="img/dunya-sabit.webp" width="900" height="900" alt="">
+        <canvas aria-hidden="true"></canvas>
+        <span class="pin" aria-hidden="true"><b data-t="tr">Türkiye</b></span>
+      </div>
+    </div>
+  </section>
+
+  <ul class="tasks wrap">
+    <li><a href="#basvuru"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12zM29 5v8h8M18 21h13M18 28h13M18 35h7"/></svg><span><b data-t="c1">Başvuru yap</b><span data-t="c1d">Formu adım adım doldurun</span></span><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4l9 8-9 8"/></svg></a></li>
+    <li><a href="#takip"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="14"/><path d="M31 31l12 12M15 21l5 5 8-9"/></svg><span><b data-t="c2">Başvurumu takip et</b><span data-t="c2d">Numaranızla sonucu görün</span></span><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4l9 8-9 8"/></svg></a></li>
+    <li><a href="#yardim"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 28v-5a17 17 0 0 1 34 0v5M7 27h7v11H9q-2 0-2-2zM41 27h-7v11h5q2 0 2-2zM38 38q0 6-9 6"/></svg><span><b data-t="c3">Yardım al</b><span data-t="c3d">Telefon, asistan veya yüz yüze</span></span><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4l9 8-9 8"/></svg></a></li>
+  </ul>
+
+  <section class="wrap sit" id="durumlar" aria-labelledby="h-sit" tabindex="-1">
+    <h2 id="h-sit" data-t="sitH">Durumunuz nedir?</h2>
+    <p class="sub" data-t="sitP">Size uygun olanı seçin. Yalnızca sizi ilgilendiren belgeleri ve adımları gösterelim.</p>
+    <ul class="cards">
+      <li><a href="#ogrenci"><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M28 28v9q20 9 40 0v-9M76 24v13M30 58h50q-5 7 0 14H30M36 63h38M36 67h38M66 44H20q5 7 0 14h46M26 49h36M26 53h36"/><path class="d" d="M48 9l35 13-35 13-35-13zM16 58h14v14H16zM66 44h14v14H66z"/></svg><span><b data-t="s1">Öğrenci</b><span data-t="s1d">Üniversite, Türkçe kursu veya değişim programı için geliyorum.</span></span></a></li>
+      <li><a href="#turist"><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M39 22V9h18v13M31 22h34q5 0 5 5v38q0 5-5 5H31q-5 0-5-5V27q0-5 5-5zM34 70v5M62 70v5M70 34l9 5-3 10-6-3"/><path class="d" d="M35 22h7v48h-7zM54 22h7v48h-7z"/></svg><span><b data-t="s2">Turist veya kısa süreli kalış</b><span data-t="s2d">Gezmek ya da kısa bir süre kalmak istiyorum.</span></span></a></li>
+      <li><a href="#aile"><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M23 20a8 8 0 1 0 16 0a8 8 0 1 0-16 0M14 70V47q0-13 17-13 7 0 11 3"/><path class="d" d="M57 20a8 8 0 1 0 16 0a8 8 0 1 0-16 0M82 70V47q0-13-17-13-7 0-11 3 5 4 5 9-3 4-1 8 5 4 5 16z"/><path d="M41 47a7 7 0 1 0 14 0a7 7 0 1 0-14 0M34 70v-2q0-11 14-11t14 11v2"/></svg><span><b data-t="s3">Aile üyesi</b><span data-t="s3d">Türkiye'deki ailemin yanında yaşayacağım.</span></span></a></li>
+      <li><a href="#calisan"><svg viewBox="0 0 96 80" aria-hidden="true"><g transform="rotate(45 48 40)"><rect class="d" x="41" y="44" width="14" height="33" rx="6"/><path d="M46 44V16h4v28M44.500 16l1-11h5l1 11z"/></g><g transform="rotate(-45 48 40)"><path class="k" d="M42 31v37a6 6 0 0 0 12 0V31a14 14 0 0 0 4-24v12l-6 5h-8l-6-5V7a14 14 0 0 0 4 24z"/><circle cx="48" cy="67" r="2"/></g></svg><span><b data-t="s4">Çalışan</b><span data-t="s4d">Çalışma iznim var ya da alacağım.</span></span></a></li>
+      <li><a href="#uzun-donem"><svg viewBox="0 0 96 80" aria-hidden="true"><rect x="10" y="14" width="76" height="52" rx="5"/><path class="d" d="M17 23h28v34H17z"/><path class="a" d="M26 34a5 5 0 1 0 10 0a5 5 0 1 0-10 0M21 53q0-10 10-10t10 10"/><path d="M52 25h26M52 32h26M52 39h18M52 54q5-10 7-6t-2 6q5-6 7-5t2 5q4-5 10-3"/></svg><span><b data-t="s5">Uzun dönem</b><span data-t="s5d">Uzun yıllardır Türkiye'de yaşıyorum.</span></span></a></li>
+      <li><a href="#uzatma"><svg viewBox="0 0 96 80" aria-hidden="true"><path class="d" d="M28 6h40v50H28z"/><path class="k" d="M20 14h40v58H20z"/><path d="M27 25h26M27 32h26M27 39h26M27 46h14"/><circle class="d o" cx="64" cy="56" r="17"/><path class="a" d="M64 46v11l7 4"/></svg><span><b data-t="s6">İznimi uzatmak istiyorum</b><span data-t="s6d">İkamet iznimin süresi dolmak üzere.</span></span></a></li>
+    </ul>
+  </section>
+
+  <section class="how" aria-labelledby="h-how">
+    <img src="img/arkadaslar.jpg" width="1800" height="1100" loading="lazy" alt="">
+    <div class="wrap"><div class="sheet">
+      <h2 id="h-how" data-t="howH">Dört adımda başvuru</h2>
+      <ol>
+        <li><h3 data-t="h1t">Durumunuzu seçin</h3><p data-t="h1d">Öğrenci, aile üyesi, çalışan... Doğru yolu birlikte bulalım.</p></li>
+        <li><h3 data-t="h2t">Belgelerinizi hazırlayın</h3><p data-t="h2d">Listeyi işaretleyerek ilerleyin, eksik kalmasın.</p></li>
+        <li><h3 data-t="h3t">Formu doldurun</h3><p data-t="h3d">Her adımda ne yazacağınız örnekle anlatılır.</p></li>
+        <li><h3 data-t="h4t">Randevunuza gidin</h3><p data-t="h4d">Belgelerin asıllarını yanınızda götürün.</p></li>
+      </ol>
+    </div></div>
+  </section>
+
+  <!-- Site tanıtım videosu en son bu bölüme eklenecek -->
+
+  <section class="help" id="destek-bolumu" aria-labelledby="h-help" tabindex="-1"><div class="wrap">
+    <img src="img/destek.jpg" width="1200" height="900" loading="lazy" alt="">
+    <div>
+      <h2 id="h-help" data-t="helpH">Takıldığınız yerde yanınızdayız</h2>
+      <h3 data-t="k1">157'yi arayın</h3><p data-t="k1d">Yabancılar İletişim Merkezi (YİMER) Türkçe, İngilizce, Arapça, Rusça ve Farsça yanıt verir. Bilgi hattı hafta içi 08.00-18.00, acil yardım hattı 7/24 açıktır.</p>
+      <h3 data-t="k2">Asistana sorun</h3><p data-t="k2d">Yazarak ya da konuşarak sorun, cevabı okuyun veya dinleyin.</p><p><button type="button" class="btn line" data-asistan data-t="k2b">Asistanı aç</button></p>
+      <h3 data-t="k3">Yüz yüze görüşün</h3><p data-t="k3d">Siteyi kullanamıyorsanız bulunduğunuz ildeki göç idaresi müdürlüğüne gidebilirsiniz.</p>
+    </div>
+  </div></section>
+</div>
+<div id="sayfa" hidden></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="img/logo.svg" width="245" height="60" alt="ikametGO"><p data-t="f1">Bu site, YBS435 Dijital Erişilebilirlik ve Kapsayıcı Tasarım dersi için hazırlanmış bir öğrenci projesidir. Yazdığınız bilgiler hiçbir yere gönderilmez.</p></div>
+    <nav data-label="fnav" aria-label="Alt menü"><ul>
+      <li><a href="#basvuru" data-t="n1">Başvuru</a></li>
+      <li><a href="#takip" data-t="n2">Başvuru takibi</a></li>
+      <li><a href="#belgeler" data-t="n3">Gerekli belgeler</a></li>
+      <li><a href="#yardim" data-t="n4">Yardım</a></li>
+      <li><a href="#beyan" data-t="f2">Erişilebilirlik beyanı</a></li>
+    </ul></nav>
+    <p class="cred" data-t="f3">Fotoğraflar: Unsplash. Uydu görüntüsü: NASA. Harita: Natural Earth.</p>
+  </div>
+</footer>
+
+<button type="button" class="ses" id="as-ses" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span data-t="vOpen">Sesli asistan</span></button>
+<div class="balon" id="balon" role="region" data-label="vOpen" aria-label="Sesli asistan"><p id="bal-durum" role="status"></p><p id="bal-metin"></p><button type="button" id="bal-kapat" data-t="close" hidden>Kapat</button></div>
+<button type="button" class="ask" id="as-ac" aria-expanded="false" aria-controls="asistan" data-asistan><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H11l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span data-t="aOpen">Asistana sor</span></button>
+<section class="chat" id="asistan" role="dialog" aria-labelledby="as-h" hidden>
+  <div class="top"><h2 id="as-h" data-t="aT">Akıllı ve sesli asistan</h2><button type="button" id="as-kapat" data-label="close" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <div class="log" id="as-log" tabindex="0" role="log" aria-labelledby="as-h"></div>
+  <form id="as-form"><label for="as-soru" data-t="aIn">Sorunuz</label><div><input id="as-soru" type="text" autocomplete="off" aria-describedby="as-not"><button class="btn" data-t="aSend">Gönder</button></div><button type="button" class="btn line mic" id="as-mik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span></span></button><p id="as-durum" role="status"></p><p id="as-not" data-t="aNote">Asistan hazır cevaplar verir. Kişisel bilgi vermeyin. Konuşursanız sesiniz tarayıcınızın konuşma hizmetine gönderilebilir.</p></form>
+</section>
+<p class="toast" role="status" id="bildirim"></p>
+
+<script src="js/diller.js"></script>
+<script src="js/metin/tr.js"></script>
+<script src="js/metin/en.js"></script>
+<script src="js/metin/ar.js"></script>
+<script src="js/metin/ru.js"></script>
+<script src="js/metin/fr.js"></script>
+<script src="js/sayfalar.js"></script>
+<script src="js/komutlar.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
