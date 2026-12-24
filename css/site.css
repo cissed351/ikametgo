@@ -58,8 +58,8 @@ header{background:#fff;border-bottom:1px solid #d9d2d3}
 .globe>img{object-fit:cover;object-position:50% 50%}
 .globe canvas{opacity:0;transition:opacity .5s}
 .globe.on canvas{opacity:1}.globe.on>img{opacity:0}
-.pin{position:absolute;top:0;left:0;pointer-events:none;opacity:0;transition:opacity .4s}
-.globe.geldi .pin{opacity:1}
+.pin{position:absolute;top:0;left:0;pointer-events:none;visibility:hidden;opacity:0;transition:opacity .4s}
+.globe.geldi .pin{visibility:visible;opacity:1}
 .pin b{position:absolute;left:0;bottom:46px;transform:translateX(-50%);background:var(--ana);color:#fff;border:2px solid #fff;font-size:17px;padding:6px 14px;border-radius:10px;white-space:nowrap}
 .pin b::after{content:"";position:absolute;left:50%;top:100%;width:3px;height:26px;margin-left:-1.5px;background:#fff}
 
@@ -111,8 +111,8 @@ footer a{display:inline-block;padding-block:9px}
 .ask svg{width:26px}.ask:hover{background:var(--ana-koyu)}
 .ses{position:fixed;inset-inline-start:18px;bottom:18px;z-index:20;display:grid;place-items:center;width:66px;height:66px;padding:0;border:3px solid #fff;border-radius:50%;background:var(--ana);color:#fff;font:inherit;cursor:pointer;box-shadow:0 6px 18px -6px #0d0d0d80}
 .ses svg{width:32px}.ses:hover{background:var(--ana-koyu)}.ses.acik{box-shadow:0 0 0 6px #a5002159}.ses:focus-visible{border-radius:50%}
-.ses span{position:absolute;inset-inline-start:74px;padding:8px 14px;border-radius:10px;background:var(--yazi);color:#fff;font-size:16px;font-weight:650;white-space:nowrap;opacity:0;pointer-events:none}
-.ses:hover span,.ses:focus-visible span{opacity:1}.ses:has(+.balon.ac) span{opacity:0}
+.ses span{position:absolute;inset-inline-start:74px;padding:8px 14px;border-radius:10px;background:var(--yazi);color:#fff;font-size:16px;font-weight:650;white-space:nowrap;visibility:hidden;pointer-events:none}
+.ses:hover span,.ses:focus-visible span{visibility:visible}.ses:has(+.balon.ac) span{visibility:hidden}
 .balon{position:fixed;inset-inline-start:96px;bottom:22px;z-index:22;width:fit-content;max-width:min(400px,calc(100vw - 112px));max-height:calc(100vh - 40px);overflow-y:auto;padding:14px 20px;background:#fff;color:var(--yazi);border:2px solid var(--ana);border-radius:15px;box-shadow:0 6px 18px -6px #0d0d0d80;opacity:0;pointer-events:none}
 .balon.ac{opacity:1;pointer-events:auto}
 #bal-durum{font-size:18px;font-weight:700}#bal-metin{font-size:16px;color:var(--soft)}
